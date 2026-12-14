@@ -40,15 +40,6 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 - WAVE was run on the live page: the supplied report shows zero errors, zero contrast errors, and zero alerts. WAVE also reports 7 features, 18 structural elements, 8 ARIA items, and an AIM score of 10/10. WAVE itself notes that manual testing is still necessary.
 - The contact email is currently a sample placeholder (`ajay.example@email.com`) and should be replaced with the real contact address before the portfolio is used professionally.
 
-### Keyboard and WAVE test checklist
-
-- [ ] Press Tab from the top of the page; the skip link should appear first.
-- [ ] Press Enter on the skip link; focus should move to the main content.
-- [ ] Navigate all links using Tab and Shift+Tab; focus indicators should remain visible.
-- [ ] Press Enter on navigation links; section headings should not be hidden behind the sticky header.
-- [ ] Check that all images load and have meaningful alternative text.
-- [x] Run the live URL through [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/) and record the reported counts below.
-- [ ] Test the layout at a narrow mobile viewport and confirm there is no horizontal scrolling.
 
 ### Final WAVE results
 
