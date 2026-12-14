@@ -3,11 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
   <meta name="description" content="Personal portfolio of Ajay — web developer building responsive, accessible web experiences." />
   <title>Ajay | Personal Portfolio</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand-logo">Ajay.dev</a>
@@ -23,6 +25,7 @@
   </header>
 
   <main id="top">
+    <span id="main-content" class="main-content-anchor" tabindex="-1"></span>
     <section class="hero" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-content">
@@ -42,6 +45,8 @@
             alt="Minimalist geometric portrait illustration representing Ajay"
             width="320"
             height="320"
+            decoding="async"
+            fetchpriority="high"
           />
         </div>
       </div>
@@ -93,6 +98,8 @@
               alt="Preview card for Project One: Responsive Landing Page"
               width="600"
               height="340"
+              loading="lazy"
+              decoding="async"
             />
             <div class="project-body">
               <h3>Project One: Landing Page</h3>
@@ -107,6 +114,8 @@
               alt="Preview card for Project Two: Task Board UI"
               width="600"
               height="340"
+              loading="lazy"
+              decoding="async"
             />
             <div class="project-body">
               <h3>Project Two: Task Board UI</h3>
@@ -121,6 +130,8 @@
               alt="Preview card for Project Three: Recipe &amp; Notes Hub"
               width="600"
               height="340"
+              loading="lazy"
+              decoding="async"
             />
             <div class="project-body">
               <h3>Project Three: Notes Hub</h3>
