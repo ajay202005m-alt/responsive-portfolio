@@ -19,7 +19,7 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 | Best Practices | Not recorded — run baseline before applying fixes | Pending post-fix run |
 | SEO | Not recorded — run baseline before applying fixes | Pending post-fix run |
 
-> Important: The original baseline must be measured against the original deployed commit. The current deployed version contains the fixes below. If you did not save the original Lighthouse report before the changes, use the GitHub commit history to temporarily deploy the original commit, run Lighthouse, then restore the latest commit and run it again. Keep the same Chrome version, Mobile mode, and test conditions.
+> Important: The original baseline was not captured before the fixes. The original portfolio source is preserved at commit `664bb708875ad29dc6e67c0fb71ae939ef153516`. To compare fairly, clone the repository, check out that commit for the baseline, run a local server and Lighthouse in Mobile mode, then check out `main` and repeat with the same local server, Chrome version, and Lighthouse settings. Commands: `git clone https://github.com/ajay202005m-alt/responsive-portfolio.git` → `cd responsive-portfolio` → `git checkout 664bb708875ad29dc6e67c0fb71ae939ef153516` → `python -m http.server 8000`; run Lighthouse at `http://localhost:8000/`; stop the server, run `git checkout main`, restart the server, and repeat. Record both sets of scores below. The baseline commit is [available here](https://github.com/ajay202005m-alt/responsive-portfolio/commit/664bb708875ad29dc6e67c0fb71ae939ef153516).
 
 ### Issues identified and fixes
 
