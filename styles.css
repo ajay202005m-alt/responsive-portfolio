@@ -31,7 +31,6 @@ body {
   line-height: 1.6;
   color: var(--text-main);
   background-color: var(--bg-page);
-  overflow-x: hidden;
 }
 
 img {
@@ -355,5 +354,43 @@ h1 {
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: 1.5rem;
+  }
+}
+
+
+/* Accessibility and navigation refinements */
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: #ffffff;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  border-radius: 6px;
+  transform: translateY(-160%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+.main-content-anchor {
+  display: block;
+  position: relative;
+  top: -1rem;
+  visibility: hidden;
+}
+section[id] {
+  scroll-margin-top: 5.5rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }
