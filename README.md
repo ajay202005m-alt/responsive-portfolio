@@ -6,7 +6,7 @@ A mobile-first, responsive one-page portfolio built with semantic HTML5 and CSS 
 
 ## Website Performance & Accessibility Audit
 
-Audit scope: the live GitHub Pages portfolio above. The source review identified and fixed the issues listed below. Lighthouse scores and WAVE results are deliberately not fabricated; record the values from your own Chrome/WAVE runs in the results table before submitting.
+Audit scope: the live GitHub Pages portfolio above. The before screenshot is from the original version served at `http://localhost:8000/`; the after screenshot is from the updated GitHub Pages deployment. The WAVE screenshot is for the live GitHub Pages URL. The results below are transcribed from the supplied screenshots.
 
 ### Lighthouse results (Mobile)
 
@@ -14,12 +14,12 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 
 | Category | Before | After |
 |---|---:|---:|
-| Performance | Not recorded — run baseline before applying fixes | Pending post-fix run |
-| Accessibility | Not recorded — run baseline before applying fixes | Pending post-fix run |
-| Best Practices | Not recorded — run baseline before applying fixes | Pending post-fix run |
-| SEO | Not recorded — run baseline before applying fixes | Pending post-fix run |
+| Performance | 73 | 83 |
+| Accessibility | 100 | 100 |
+| Best Practices | 96 | 96 |
+| SEO | 100 | 100 |
 
-> Important: The original baseline was not captured before the fixes. The original portfolio source is preserved at commit `664bb708875ad29dc6e67c0fb71ae939ef153516`. To compare fairly, clone the repository, check out that commit for the baseline, run a local server and Lighthouse in Mobile mode, then check out `main` and repeat with the same local server, Chrome version, and Lighthouse settings. Commands: `git clone https://github.com/ajay202005m-alt/responsive-portfolio.git` → `cd responsive-portfolio` → `git checkout 664bb708875ad29dc6e67c0fb71ae939ef153516` → `python -m http.server 8000`; run Lighthouse at `http://localhost:8000/`; stop the server, run `git checkout main`, restart the server, and repeat. Record both sets of scores below. The baseline commit is [available here](https://github.com/ajay202005m-alt/responsive-portfolio/commit/664bb708875ad29dc6e67c0fb71ae939ef153516).
+> The supplied screenshots show the original version at `http://localhost:8000/` and the updated version at the live GitHub Pages URL. They show a **10-point Performance improvement** (73 → 83), while Accessibility, Best Practices, and SEO remain unchanged. For strict reproducibility, confirm both runs used Lighthouse Mobile mode and the same Chrome/Lighthouse settings. The original baseline commit is [available here](https://github.com/ajay202005m-alt/responsive-portfolio/commit/664bb708875ad29dc6e67c0fb71ae939ef153516).
 
 ### Issues identified and fixes
 
@@ -37,7 +37,7 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 - Images already had explicit `width` and `height` attributes and descriptive `alt` text.
 - The page already used semantic header, nav, main, section, article, and footer landmarks.
 - The navigation already had an accessible label and visible keyboard focus styling.
-- The color palette uses dark text on light surfaces and white text on dark surfaces; still verify the live page with WAVE and record any remaining alerts.
+- WAVE was run on the live page: the supplied report shows zero errors, zero contrast errors, and zero alerts. WAVE also reports 7 features, 18 structural elements, 8 ARIA items, and an AIM score of 10/10. WAVE itself notes that manual testing is still necessary.
 - The contact email is currently a sample placeholder (`ajay.example@email.com`) and should be replaced with the real contact address before the portfolio is used professionally.
 
 ### Keyboard and WAVE test checklist
@@ -47,15 +47,21 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 - [ ] Navigate all links using Tab and Shift+Tab; focus indicators should remain visible.
 - [ ] Press Enter on navigation links; section headings should not be hidden behind the sticky header.
 - [ ] Check that all images load and have meaningful alternative text.
-- [ ] Run the live URL through [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/) and record any errors, alerts, and contrast errors here.
+- [x] Run the live URL through [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/) and record the reported counts below.
 - [ ] Test the layout at a narrow mobile viewport and confirm there is no horizontal scrolling.
 
 ### Final WAVE results
 
-Not yet recorded. Add the actual WAVE counts after testing the live URL:
-- Errors: Pending
-- Contrast errors: Pending
-- Alerts: Pending
+Results from the supplied WAVE screenshot of the live portfolio:
+- Errors: **0**
+- Contrast errors: **0**
+- Alerts: **0**
+- Features: **7**
+- Structural elements: **18**
+- ARIA: **8**
+- AIM score: **10/10**
+
+WAVE reports no automatically detected errors, but this does not replace manual keyboard and assistive-technology testing.
 
 ### Project sections
 
