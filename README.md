@@ -12,7 +12,10 @@ Audit scope: the live GitHub Pages portfolio above. The before screenshot is fro
 
 The screenshots below document the Lighthouse comparison and the WAVE accessibility scan. The Lighthouse scores shown are Performance 73 before and 83 after; WAVE reports 0 errors, 0 contrast errors, and 0 alerts.
 
-![Task 5 audit screenshots: Lighthouse before and after, plus WAVE accessibility report](screenshots/task5-audit-screenshots.webp)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cb660467-4214-4dce-8ffb-a0c89818ed51" />
+
+
+
 
 ### Lighthouse results (Mobile)
 
