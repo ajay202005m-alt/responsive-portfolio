@@ -8,6 +8,12 @@ A mobile-first, responsive one-page portfolio built with semantic HTML5 and CSS 
 
 Audit scope: the live GitHub Pages portfolio above. The before screenshot is from the original version served at `http://localhost:8000/`; the after screenshot is from the updated GitHub Pages deployment. The WAVE screenshot is for the live GitHub Pages URL. The results below are transcribed from the supplied screenshots.
 
+### Audit screenshots
+
+The screenshots below document the Lighthouse comparison and the WAVE accessibility scan. The Lighthouse scores shown are Performance 73 before and 83 after; WAVE reports 0 errors, 0 contrast errors, and 0 alerts.
+
+![Task 5 audit screenshots: Lighthouse before and after, plus WAVE accessibility report](screenshots/task5-audit-screenshots.webp)
+
 ### Lighthouse results (Mobile)
 
 Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both the before and after runs.
