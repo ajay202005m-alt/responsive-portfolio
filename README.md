@@ -42,15 +42,6 @@ Run Lighthouse in Chrome DevTools with the **Mobile** device setting for both th
 6. **Horizontal overflow was being hidden globally instead of diagnosed.** Removed `overflow-x: hidden` from the body; the layout should not conceal unintended horizontal overflow. Check at narrow viewport widths after deployment.
 7. **Hero image loading priority was not explicit.** Marked the above-the-fold hero illustration with `fetchpriority="high"` and asynchronous decoding. The illustration is an SVG, so it is already a scalable, compact vector asset rather than a large raster image.
 
-### Other checks
-
-- The document already had a descriptive `<title>` and meta description.
-- Images already had explicit `width` and `height` attributes and descriptive `alt` text.
-- The page already used semantic header, nav, main, section, article, and footer landmarks.
-- The navigation already had an accessible label and visible keyboard focus styling.
-- WAVE was run on the live page: the supplied report shows zero errors, zero contrast errors, and zero alerts. WAVE also reports 7 features, 18 structural elements, 8 ARIA items, and an AIM score of 10/10. WAVE itself notes that manual testing is still necessary.
-- The contact email is currently a sample placeholder (`ajay.example@email.com`) and should be replaced with the real contact address before the portfolio is used professionally.
-
 
 ### Final WAVE results
 
