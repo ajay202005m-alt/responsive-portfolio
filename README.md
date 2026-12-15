@@ -16,6 +16,7 @@ The screenshots below document the Lighthouse comparison and the WAVE accessibil
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/466fac00-d25f-4407-a81a-a6d8f3cb8d80" />
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e6da0d26-b4fc-4bc2-8730-aee81dc2d600" />
 
 
 ### Lighthouse results (Mobile)
